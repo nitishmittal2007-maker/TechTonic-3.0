@@ -643,3 +643,28 @@
     </td>
   </tr>
 </table>
+
+
+<!-- Contributor Card -->
+<table>
+  <tr>
+    <td align="center" width="150">
+      <a href="https://github.com/nitishmittal2007-maker">
+        <img src="https://github.com/nitishmittal2007-maker.png?size=160" width="105" height="105" alt="Nitish Mittal" />
+      </a>
+      <br />
+      <a href="https://github.com/nitishmittal2007-maker">
+        <img src="https://img.shields.io/badge/@nitishmittal2007-maker-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+    </td>
+    <td width="600">
+      <h3><a href="https://github.com/nitishmittal2007-maker">Nitish Mittal</a></h3>
+      <img src="https://img.shields.io/badge/Contributor-238636?style=flat-square" alt="Contributor" />
+      <img src="https://img.shields.io/badge/OpenCode-'26-1f6feb?style=flat-square" alt="OpenCode" />
+      <br /><br />
+      <b>Stack:</b> <code>HTML</code> <code>CSS</code> <code>JavaScript</code> 
+      <br />
+      <b>One-liner:</b> <i>"Here for the code, the commits, and the community."</i>
+    </td>
+  </tr>
+</table>
